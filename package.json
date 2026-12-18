@@ -1,0 +1,8 @@
+{
+  "name": "boom-arena-server",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Boom Arena online match server: puts real players in the same match and fills empty places with bots.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" }
+}
